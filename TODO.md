@@ -2,8 +2,8 @@
 
 These are features, which will be implemented in future versions.
 
-| Name | Discription | State |
--------|-------------|-------|
+| Name | Discription |
+-------|-------------|
 | Password | Server requires a password to interact with |
 | Flair option | Let user have flair |
 | JSON database | Have server save data in pure JSON files |
@@ -15,6 +15,6 @@ These are features, which will be implemented in future versions.
 | https option | Let server and client communicate via https |
 | Markdown | Allow posts to be formatted in markdown |
 | CAPTCHA | Have users prove humanity with CAPTCHAs |
-| CDN | Have images saved on CDN | Branched |
-| Theme | Let servers have certain color themes on client devices | Branched |
-| Delete | Give OP some time to delete a post, after it has been created | Branched |
+| CDN | Have images saved on CDN |
+| Theme | Let servers have certain color themes on client devices |
+| Delete | Give OP some time to delete a post, after it has been created |
