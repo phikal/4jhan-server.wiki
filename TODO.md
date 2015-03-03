@@ -16,3 +16,4 @@ These are features, which will be implemented in future versions.
 | CAPTCHA | Have users prove humanity with CAPTCHAs | Branched |
 | CDN | Have images saved on CDN | Branched |
 | Theme | Let servers have certain color themes on client devices | Branched |
+| Delete | Give OP some time to delete a post, after it has been created | Branched |
