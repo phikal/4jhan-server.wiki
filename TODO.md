@@ -2,7 +2,7 @@
 
 These are features, which will be implemented in future versions.
 
-| Name | Discription |
+| Name | Description |
 -------|-------------|
 | Password | Server requires a password to interact with |
 | Flair option | Let user have flair |
@@ -18,3 +18,4 @@ These are features, which will be implemented in future versions.
 | CDN | Have images saved on CDN |
 | Theme | Let servers have certain color themes on client devices |
 | Delete | Give OP some time to delete a post, after it has been created |
+| Thumbnails | A smaller preview of an image for clients. |
