@@ -19,3 +19,4 @@ These are features, which will be implemented in future versions.
 | Theme | Let servers have certain color themes on client devices |
 | Delete | Give OP some time to delete a post, after it has been created |
 | Thumbnails | A smaller preview of an image for clients. |
+| Search | Let user search threads |
