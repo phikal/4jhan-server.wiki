@@ -1,3 +1,5 @@
+# Welcome to the Wiki
+
 #### What is it?
 >4jhan is a minimal image board server. Contrary to conventional image boards, [4jhan](http://www.4chan.org/) or [2chan](http://www.2chan.net/) only hosts the data without a UI. This makes it easier for anyone to run a server with port-forwarding on a device like the [Raspberry Pi](https://www.raspberrypi.org/). It's basically just a API server.
 
