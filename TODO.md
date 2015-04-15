@@ -1,5 +1,3 @@
-## TODO
-
 These are features, which will be implemented in future versions.
 
 | Name | Description |
