@@ -1,6 +1,6 @@
 These are the paths that the server hosts and the client accesses.
 
-#### `GET:/`
+##### `GET:/`
 
 The server information formated as as JSON object:
 
@@ -8,7 +8,7 @@ The server information formated as as JSON object:
 |----------|----------|-----------------|-------------|
 | `name`   | `String` | Server name     | `Nameless 4jhan server` |
 | `short`  | `String` | Short server name  | `z` |
-| `admin`  | `String` | Admin pseudonym/name | |
+| `admin`  | `String` | Admin pseudoname/name | |
 | `discription` | `String` | Server description (f.e.: What is server for? What kind?) | `A 4jhan server` |
 | `nsfw`   | `Boolean`| Is not server safe for work? | `false` |
 | `timeout` | `Number` | After how many minutes are posts deleted? | `60` |
@@ -24,7 +24,9 @@ The server information formated as as JSON object:
 
 Some values may not be hosted, f.e.: `page`. If that is so, they are ignored (no pages)
 
-#### `GET:/list`
+---
+
+##### `GET:/list`
 
 A JSON array of posts
 This is one post:
@@ -39,7 +41,9 @@ This is one post:
 | `upload` | `String` | The post upload date, [RFC 822 format](https://www.ietf.org/rfc/rfc0822.txt) |
 | `tripcode` | `String` | Commenter's tripcode authentication |
 
-#### `GET:/thread/$id`
+---
+
+##### `GET:/thread/$id`
 
 A JSON object contining a post and its comments.
 It is built up just like the table above,
@@ -58,13 +62,19 @@ This is one comment:
 
 The server may or may not send extra values, depending on the database used. These can be ignored.
 
+---
+
 ##### `GET:/img/$img`
 
 Returns image file `$img`.
 
+---
+
 ##### `GET:/thumb/$thumb`
 
 If thumbnails are enabled, this path will return a compressed version of `GET:/img/$thumb`, but if not, it will return the same as `GET:/img/$img`.
+
+---
 
 ##### `POST:/upload`
 
@@ -77,6 +87,8 @@ A `multipart/form-data` form used for uploading posts.
 | `title`  | `String` | Post title |
 | `name`   | `String` | OP's pseudonym, format: `name#password` |
 | `url`    | `String` | An URL, to which the user will be redirected after upload. Optional |
+
+---
 
 ##### `POST:/comment`
 
