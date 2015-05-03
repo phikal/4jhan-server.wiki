@@ -4,7 +4,7 @@
 >4jhan is a minimal image board server. Contrary to conventional image boards, [4chan](http://www.4chan.org/) or [2chan](http://www.2chan.net/) only hosts the data without a UI. This makes it easier for anyone to run a server with port-forwarding on a device like the [Raspberry Pi](https://www.raspberrypi.org/). It's basically just a API server.
 
 #### How to use it?
->If you don't enjoy reading JSON and sending manual POST requests, you're going to need a client to interpret the data. We are still working on a client, and it should be finished *in the future*.
+>If you don't enjoy reading JSON and sending manual POST requests, you're going to need a client to interpret the data. We are still working on a client, and it should be finished *in the future*. Currently this [Minimal HTTP Client](https://gist.github.com/phikal/3254a5cd996c27527431) exists, for creating posts and commenting.
 
 #### On configurability
 >A server can be configured from anything like a *free-of-censorship public anonymous server* to a *password-protected username required server*.
