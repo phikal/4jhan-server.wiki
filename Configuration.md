@@ -19,12 +19,14 @@ The configuration file is `config.json`. It has to be places in the root project
 | `extra` | `String` | Extra description |
 | `file` | `Array` | Allowed file types |
 | `tripcode` | `Boolean` | Are tripcodes enabled? |
-| `upload` | `String` | Local directory for image uplaod, `./img/` as default |
+| `upload` | `String` | Local directory for image upload, `./img/` as default |
 | `markdown` | `Boolean` | Enable Markdown input (HTML output). |
 | `thumb` | `Boolean` | Enable thumbnails, `false` by default. |
 | `static` | `Boolean` | Are images served by the server? `true` by default. |
+| `limit` | `Number` | Set's limit for posts on server. Sorts by last time commented. If post falls below limit it will be deleted. |
+| `https` | `Object` | Contains keys `key` and `cert`, pointing to respective files. |
 
-A config file is neccecary, althoug it can only contain `{}`. If that is so, the default options will be used (Not recomended).
+A config file is necessary, although it can only contain `{}`. If that is so, the default options will be used (Not recommended).
 
 #### Robots.txt
 
