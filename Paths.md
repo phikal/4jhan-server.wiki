@@ -21,6 +21,7 @@ The server information formated as as JSON object:
 | `extra` | `String` | Extra description (rules, attribution, nonsense) | |
 | `files` | `Array`  | Allowed file types | ` [ 'png', 'jpg', 'gif' ] ` |
 | `tripcode` | `Boolean` | Are tripcodes enabled?| `true` |
+| `access` | `String` | Either undefined, `pass` or `auth`, indicated auth type. | |
 
 Some values may not be hosted, f.e.: `page`. If that is so, they are ignored (no pages)
 
@@ -99,3 +100,19 @@ A `multipart/form-data` form used for uploading posts.
 | `name`   | `String` | Commenter's pseudonym, format: `name#password`|
 | `url`    | `String` | An URL, to which the user will be redirected after upload. Optional |
 | `op`     | `String` | ID of the post to add comment to. |
+
+### Tripcodes
+
+If the admin enables tripcodes, users can format the `name` variable in `POST:/upload` and `POST:/comment`, in the following style: `username#password`. The username will be used as the normal name, while password is used to create the unique trip code. 
+
+### Limited Access
+
+By default a 4jhan server is free and open for all. If the admin wants or requires _limited access_, he can set it up with the configuration option `pass`, for a one-password-for-all, and `auth`, creating a password-per-user setup.
+
+#### Passwords - `pass`
+
+Using [OAuth](http://en.wikipedia.org/wiki/OAuth) with any user name and the correct password, the use can access any of the above specified paths. `GET:/` is the only path that can be accesed without any password.
+
+#### Auth - `auth`
+
+Just as with password, the client used OAuth to provide the necessary data. Username and password are used to create a tripcode. The server has a tripcode for every username, and if the generated code matches the saved one, user may access anything he needs. Just as with password, `GET:/`  is public.
