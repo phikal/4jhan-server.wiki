@@ -1,4 +1,4 @@
-These are the paths that the server hosts and the client accesses.
+These are the HTTP paths that the server hosts and the client accesses.
 
 ##### `GET:/`
 
